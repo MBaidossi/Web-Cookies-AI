@@ -16,10 +16,9 @@ Try changing the heading in HTML, the background in CSS and the message in scrip
 Download this repository (Code > Download ZIP), extract it, and open the folder in your editor. Open a terminal in that folder and run:
 
 ```sh
-python -m http.server 8000
+py -m http.server 8000
 ```
-
-On Windows try `py -m http.server 8000` if needed; on macOS/Linux try `python3 -m http.server 8000`. Visit http://localhost:8000 in Chrome or Edge. Keep the terminal running. Do not open the HTML file directly, because cookie behavior on file URLs is unreliable.
+on macOS/Linux try `python3 -m http.server 8000`. Visit http://localhost:8000 in Chrome or Edge. Keep the terminal running. Do not open the HTML file directly, because cookie behavior on file URLs is unreliable.
 
 ## 3. Make the website remember you
 The starter has a nickname input, color picker and save button. The cookie helpers are already provided. Your task is to complete script.js.
