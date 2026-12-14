@@ -12,7 +12,7 @@ Open the starter files. Ask AI:
 
 Try changing the heading in HTML, the background in CSS and the message in script.js once you have launched the website in step 2. Predict each result before refreshing. Record your discoveries in reflection.md.
 
-## 2. Run your website (5 minutes)
+## 2. Run your website 
 Download this repository (Code > Download ZIP), extract it, and open the folder in your editor. Open a terminal in that folder and run:
 
 ```sh
@@ -21,7 +21,7 @@ python -m http.server 8000
 
 On Windows try `py -m http.server 8000` if needed; on macOS/Linux try `python3 -m http.server 8000`. Visit http://localhost:8000 in Chrome or Edge. Keep the terminal running. Do not open the HTML file directly, because cookie behavior on file URLs is unreliable.
 
-## 3. Make the website remember you (15 minutes)
+## 3. Make the website remember you
 The starter has a nickname input, color picker and save button. The cookie helpers are already provided. Your task is to complete script.js.
 
 - Read the nickname input when Save is clicked.
@@ -33,7 +33,7 @@ Ask AI for one hint at a time, such as: "How do I read an input's value in JavaS
 
 Checkpoint: save a fake nickname, refresh, and verify it remains. Close and reopen the tab at the same URL and test again.
 
-## 4. Remember a color (15 minutes)
+## 4. Remember a color
 - Read the color picker value on Save.
 - Apply it to the page background.
 - Save it in a cookie called `meet_color` and restore it on page load.
@@ -41,7 +41,7 @@ Checkpoint: save a fake nickname, refresh, and verify it remains. Close and reop
 
 Hint prompts: "How can JavaScript change a page's background?" and "How can I restore a color input from a saved string?"
 
-## 5. Investigate cookies (10 minutes)
+## 5. Investigate cookies
 Open Developer Tools (F12 or right-click > Inspect). In Chrome/Edge go to Application > Storage > Cookies > http://localhost:8000. If Application is hidden, look in the overflow menu.
 Find the two cookies, inspect their values and expiry dates, delete one, then refresh. Predict what will happen first. Record the result. Use fake nicknames only; do not enter passwords or personal information.
 
