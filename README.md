@@ -6,10 +6,9 @@ No previous HTML, CSS or JavaScript experience is required. Work in pairs if pos
 
 ## 1. Explore with AI (15 minutes)
 Open the starter files. Ask AI:
-- What do HTML, CSS and JavaScript each do? Explain using these files and a simple analogy.
+- What do HTML, CSS and JavaScript each do?
 - How are the files connected? What are an element, an ID and a function?
 - What is a browser cookie? What happens to a normal JavaScript variable when I refresh?
-- Explain `setCookie` and `getCookie` in cookies.js line by line. Do not solve the lab for me.
 
 Try changing the heading in HTML, the background in CSS and the message in script.js once you have launched the website in step 2. Predict each result before refreshing. Record your discoveries in reflection.md.
 
